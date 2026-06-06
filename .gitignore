@@ -1,0 +1,19 @@
+# Ignore local environment keys (Crucial!)
+.env
+
+# Ignore Python virtual environment folders
+venv/
+.venv/
+env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+.pyo
+.pyd
+
+# Ignore local FAISS index (regenerates on startup)
+data/faiss_idx/
+
+# Ignore local streamlit configuration folders
+.streamlit/

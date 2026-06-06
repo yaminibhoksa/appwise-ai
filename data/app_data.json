@@ -1,0 +1,134 @@
+[
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "Productivity & Workspace",
+    "pricing_tier": "Freemium",
+    "starting_price": "$10/user/month (Plus plan)",
+    "description": "An all-in-one workspace for notes, tasks, wikis, and databases. Highly customizable and collaborative.",
+    "features": [
+      "Custom databases and relations",
+      "Kanban boards and timelines",
+      "Notion AI writing assistant",
+      "Nested page hierarchy",
+      "Real-time team collaboration"
+    ],
+    "pros": [
+      "Unmatched layout customizability",
+      "Excellent integration of documents and database architectures",
+      "Massive community templates library"
+    ],
+    "cons": [
+      "Steep learning curve for complex relational databases",
+      "Mobile application performance can be slow",
+      "Lack of robust offline functionality"
+    ],
+    "overall_score": 92,
+    "trend_score": 88,
+    "monthly_active_users_trend": [80, 82, 85, 87, 88, 91],
+    "reviews": [
+      "Notion is a superb planner. I built a custom CRM to manage my freelance pipeline. Setting up tables is tricky but worth it.",
+      "The mobile experience is disappointing. It takes too long to load when I am offline, which makes quick note-taking frustrating.",
+      "Our engineering team uses Notion as a knowledge base. The nested pages and permissions work incredibly well for keeping resources clean."
+    ]
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "category": "Productivity & Workspace",
+    "pricing_tier": "Free / Paid Commercial",
+    "starting_price": "$50/user/year (Commercial use)",
+    "description": "A powerful local-first, markdown-based knowledge base that builds a web of personal interconnected thoughts.",
+    "features": [
+      "Local storage of Markdown files",
+      "Interactive 3D graph visualization of notes",
+      "Internal linking and backlinking",
+      "Rich community plugin ecosystem",
+      "Custom CSS and themes support"
+    ],
+    "pros": [
+      "100% offline-first capability ensures fast load times",
+      "Data ownership is completely secured as files remain local",
+      "Extremely fast and lightweight application performance"
+    ],
+    "cons": [
+      "Syncing across devices requires a paid subscription or complex setup",
+      "No built-in real-time collaboration tools",
+      "Requires familiarity with Markdown formatting to maximize value"
+    ],
+    "overall_score": 94,
+    "trend_score": 95,
+    "monthly_active_users_trend": [70, 75, 81, 86, 90, 95],
+    "reviews": [
+      "Obsidian transformed how I research. The graph view helps me connect ideas across separate books I've read. Super fast software.",
+      "Syncing between my Windows PC and iPhone was a nightmare to set up manually without paying for Obsidian Sync. Otherwise, it is a masterclass in local productivity.",
+      "Obsidian is perfect if you want to keep your private logs private. No cloud leaks, completely local, and fully customizable plugins."
+    ]
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "category": "Team Communication",
+    "pricing_tier": "Freemium",
+    "starting_price": "$8.75/user/month (Pro plan)",
+    "description": "A channel-based messaging platform designed to bring teams and integrated software utilities together.",
+    "features": [
+      "Persistent team channels and threads",
+      "App integrations directory (Google Drive, Github, Zoom)",
+      "Slack Huddles for real-time audio and video",
+      "Workflow builder automation",
+      "Global file and chat search history"
+    ],
+    "pros": [
+      "Excellent ecosystem of third-party integrations",
+      "Huddles offer a very quick, low-friction alternative to scheduling calls",
+      "Intuitive and fun user interface"
+    ],
+    "cons": [
+      "Extremely expensive at scale for large enterprise teams",
+      "Free version hides message history after 90 days",
+      "Constant notifications can easily disrupt deep focus work"
+    ],
+    "overall_score": 89,
+    "trend_score": 81,
+    "monthly_active_users_trend": [95, 93, 91, 88, 85, 81],
+    "reviews": [
+      "Slack makes pinging team members painless. However, the sheer volume of channels makes me lose focus on real coding tasks.",
+      "The message deletion limit on the free tier is extremely aggressive. If your business depends on persistent data, expect to pay a premium.",
+      "We integrated our CI/CD pipelines directly into Slack channels. Getting deployment notifications in real-time has changed our release speed."
+    ]
+  },
+  {
+    "id": "teams",
+    "name": "Microsoft Teams",
+    "category": "Team Communication",
+    "pricing_tier": "Paid / Included in M365",
+    "starting_price": "$4.00/user/month (Business Basic)",
+    "description": "An enterprise workspace platform combining chats, video meetings, and integrated Microsoft 365 file storage.",
+    "features": [
+      "Deep integration with Office 365, SharePoint, and OneDrive",
+      "High-definition video conferences and webinars",
+      "Collaborative Word, PowerPoint, and Excel editing inside chats",
+      "Custom custom background noise suppression",
+      "Multi-tenant channel collaboration"
+    ],
+    "pros": [
+      "Extremely cost-effective if already paying for Microsoft 365 suites",
+      "Comprehensive compliance and enterprise security governance",
+      "Unmatched features for scheduling large-scale webinars and meetings"
+    ],
+    "cons": [
+      "System resource-heavy, notoriously slows down older PCs",
+      "Confusing interface layouts with nested teams, tabs, and folders",
+      "File management through SharePoint can become chaotic"
+    ],
+    "overall_score": 87,
+    "trend_score": 85,
+    "monthly_active_users_trend": [82, 83, 84, 85, 85, 85],
+    "reviews": [
+      "Teams is ideal for our corporate infrastructure since our IT department mandates strict security and Microsoft environments. However, it eats up way too much RAM.",
+      "I love collaborating on spreadsheets directly within our call. It saves us from sharing windows and dealing with permissions.",
+      "The layout is extremely cluttered compared to Slack. Finding a shared file in a thread often feels like digging through old nested folders."
+    ]
+  }
+]
